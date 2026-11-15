@@ -1,0 +1,365 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0c0f0d"><title>Ноябрь звучит — музыкальный адвент, 2026 · тексты и разборы</title><style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Inter:wght@400;500;600;700;800&display=swap');
+:root{
+  --bg:#0c0f0d;
+  --bg2:#111613;
+  --panel:#151a17;
+  --panel-2:#1a201c;
+  --panel-3:#202723;
+  --line:rgba(255,255,255,.08);
+  --line-strong:rgba(255,255,255,.14);
+  --text:#f4f1e9;
+  --muted:#b7b1a4;
+  --muted-2:#908878;
+  --green:#1ed760;
+  --green-deep:#169c46;
+  --autumn:#d28347;
+  --autumn-soft:#f2bf7a;
+  --copper:#b35d2f;
+  --shadow:0 22px 70px rgba(0,0,0,.42);
+  --shadow-soft:0 10px 30px rgba(0,0,0,.24);
+  --radius:24px;
+  --radius-sm:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  color:var(--text);
+  font-family:Inter,'DM Sans',system-ui,-apple-system,sans-serif;
+  background:
+    radial-gradient(circle at 12% 8%, rgba(210,131,71,.18), transparent 26%),
+    radial-gradient(circle at 88% 15%, rgba(30,215,96,.12), transparent 24%),
+    radial-gradient(circle at 70% 86%, rgba(242,191,122,.10), transparent 22%),
+    linear-gradient(180deg,#0a0d0b 0%,#0d110f 18%,#101512 52%,#0c100d 100%);
+  min-height:100vh;
+}
+body::before{
+  content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.02) 1px, transparent 1px);
+  background-size:36px 36px;
+  mask-image:linear-gradient(to bottom, rgba(0,0,0,.7), transparent 92%);
+}
+body::after{
+  content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(rgba(255,255,255,.06) .8px, transparent .8px);
+  background-size:12px 12px;opacity:.08;
+}
+a{color:inherit}
+img{display:block}
+.wrap{max-width:1380px;margin:0 auto;padding:0 32px;position:relative;z-index:1}
+.top{
+  position:sticky;top:0;z-index:20;
+  background:rgba(10,13,11,.72);
+  backdrop-filter:blur(18px) saturate(140%);
+  border-bottom:1px solid rgba(255,255,255,.06);
+  box-shadow:0 10px 40px rgba(0,0,0,.18);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#f7f2e7}
+.brand-mark{
+  width:38px;height:38px;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--green) 0%, #25b95a 54%, var(--autumn) 100%);
+  color:#0b120c;font-size:16px;font-weight:900;
+  box-shadow:0 0 0 6px rgba(30,215,96,.09), 0 10px 25px rgba(0,0,0,.35);
+}
+.edition{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+main.wrap{padding-bottom:32px}
+.hero{
+  position:relative;overflow:hidden;
+  padding:66px clamp(24px,4vw,44px) 52px;
+  margin-top:22px;
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:34px;
+  background:
+    linear-gradient(145deg, rgba(24,29,26,.95), rgba(13,17,15,.96)),
+    linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,0));
+  box-shadow:var(--shadow);
+}
+.hero::before{
+  content:'';position:absolute;right:-80px;top:-80px;width:320px;height:320px;border-radius:50%;
+  background:radial-gradient(circle, rgba(30,215,96,.32) 0%, rgba(30,215,96,.08) 42%, transparent 72%);
+  filter:blur(6px);
+}
+.hero::after{
+  content:'';position:absolute;left:-120px;bottom:-140px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle, rgba(210,131,71,.22) 0%, rgba(210,131,71,.05) 48%, transparent 72%);
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:8px 13px;border-radius:999px;
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);
+  color:var(--autumn-soft);font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;
+}
+.hero h1{
+  margin:24px 0 0;max-width:980px;
+  font:800 clamp(48px,7vw,94px)/.94 'DM Sans',Inter,sans-serif;
+  letter-spacing:-.055em;
+}
+.hero h1 em{
+  font-style:normal;
+  color:#fff7e8;
+  background:linear-gradient(90deg, var(--green), var(--autumn-soft));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.lead{max-width:760px;margin:24px 0 0;color:var(--muted);font-size:17px;line-height:1.8}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{
+  display:inline-flex;align-items:center;gap:9px;text-decoration:none;cursor:pointer;
+  border:1px solid rgba(255,255,255,.09);border-radius:999px;padding:13px 18px;
+  background:rgba(255,255,255,.04);color:var(--text);
+  font:700 13px Inter,sans-serif;transition:transform .18s ease, background .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+.btn:hover,.filter:hover,.day-action:hover,.album-link:hover,.research-links a:hover,.load-again:hover,.close:hover{
+  transform:translateY(-2px);
+}
+.btn:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.15)}
+.btn.primary{
+  background:linear-gradient(135deg,var(--green), #19be54 58%, #3adf7a 100%);
+  color:#07100a;border-color:transparent;box-shadow:0 12px 30px rgba(30,215,96,.22);
+}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0 58px}
+.fact{
+  padding:22px 20px;border-radius:22px;border:1px solid rgba(255,255,255,.08);
+  background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.015));
+  box-shadow:var(--shadow-soft);
+}
+.fact b{display:block;font:800 36px/1 'DM Sans',Inter,sans-serif;letter-spacing:-.04em;color:#fffaf1}
+.fact span{display:block;margin-top:8px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+section{margin-bottom:58px}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:22px}
+.section-head h2{margin:0;font:800 clamp(28px,4vw,46px)/1 'DM Sans',Inter,sans-serif;letter-spacing:-.04em}
+.section-head p{max-width:520px;margin:0;color:var(--muted);font-size:13px;line-height:1.75}
+.insights{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:14px}
+.insight{
+  border-radius:24px;border:1px solid rgba(255,255,255,.08);padding:24px;
+  background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.018));
+  box-shadow:var(--shadow-soft);
+}
+.insight:first-child{
+  background:
+    radial-gradient(circle at right top, rgba(210,131,71,.18), transparent 34%),
+    linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.018));
+}
+.insight .num{color:var(--green);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.insight h3{margin:18px 0 12px;font:800 24px/1.18 'DM Sans',Inter,sans-serif;letter-spacing:-.03em}
+.insight p{margin:0;color:var(--muted);font-size:13px;line-height:1.8}
+.calendar-controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:14px 0 20px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filter{
+  border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.04);color:var(--muted);
+  border-radius:999px;padding:11px 14px;font:700 12px Inter,sans-serif;cursor:pointer;
+  transition:all .18s ease;
+}
+.filter.active{background:rgba(30,215,96,.14);border-color:rgba(30,215,96,.36);color:#eaffef;box-shadow:0 10px 30px rgba(30,215,96,.1)}
+.progress{
+  padding:10px 14px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);
+  color:var(--muted);font-size:12px
+}
+.progress strong{color:#fff}
+.cal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.day{
+  position:relative;display:flex;flex-direction:column;min-height:250px;
+  padding:18px;border-radius:26px;border:1px solid rgba(255,255,255,.08);
+  background:
+    linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.018)),
+    linear-gradient(140deg, rgba(255,255,255,.02), transparent 58%);
+  box-shadow:var(--shadow-soft);
+  transition:transform .22s ease, border-color .22s ease, box-shadow .22s ease, background .22s ease;
+}
+.day:hover{transform:translateY(-4px);border-color:rgba(255,255,255,.14);box-shadow:0 20px 42px rgba(0,0,0,.34)}
+.day.is-today{border-color:rgba(210,131,71,.42);background:linear-gradient(180deg, rgba(210,131,71,.12), rgba(255,255,255,.025))}
+.day.is-done{border-color:rgba(30,215,96,.34);box-shadow:0 16px 40px rgba(30,215,96,.10)}
+.day.is-done::after{
+  content:'✓';position:absolute;top:16px;right:16px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(30,215,96,.16);border:1px solid rgba(30,215,96,.35);color:#dcffe8;font-weight:800;font-size:14px;
+}
+.day-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:14px}
+.date-num{font:800 36px/1 'DM Sans',Inter,sans-serif;letter-spacing:-.05em;color:#fffdf7}
+.date-num span{color:var(--muted);font-size:18px!important}
+.weekday{margin-top:6px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.day-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:7px 10px;border-radius:999px;background:rgba(210,131,71,.16);border:1px solid rgba(210,131,71,.28);
+  color:#ffd4b2;font-size:10px;font-weight:800;letter-spacing:.18em;text-transform:uppercase
+}
+.record-stack{display:flex;align-items:center;margin:6px 0 16px;padding-left:6px}
+.mini-cover{
+  width:62px;height:62px;object-fit:cover;border-radius:14px;border:1px solid rgba(255,255,255,.08);
+  margin-left:-6px;background:#1d221f;box-shadow:0 8px 18px rgba(0,0,0,.25)
+}
+.mini-cover:first-child{margin-left:0}
+.day-titles{display:grid;gap:9px;color:#f4efe5;font-size:13px;line-height:1.45;min-height:92px}
+.day-titles div{display:grid;grid-template-columns:28px 1fr;gap:8px;align-items:start;color:#d5d0c4}
+.day-titles b{color:var(--green);font-size:11px;letter-spacing:.12em;margin-top:2px}
+.day-action{
+  margin-top:auto;width:100%;display:flex;align-items:center;justify-content:space-between;cursor:pointer;
+  border-radius:16px;padding:14px 16px;border:1px solid rgba(255,255,255,.08);
+  background:rgba(255,255,255,.05);color:#fff;font:700 13px Inter,sans-serif;
+  transition:all .18s ease;
+}
+.day-action:hover{background:linear-gradient(135deg, rgba(30,215,96,.16), rgba(255,255,255,.06));border-color:rgba(30,215,96,.25)}
+.method,.secondary-note,.catalog-note,.track-hint{color:var(--muted);font-size:12px;line-height:1.75}
+.method{margin-top:18px;max-width:1100px}
+.method b{color:#fff8ee}
+.footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:8px 32px 36px;color:var(--muted-2);font-size:12px}
+.overlay{position:fixed;inset:0;padding:24px;background:rgba(2,4,3,.68);backdrop-filter:blur(18px);display:none;align-items:flex-start;justify-content:center;overflow:auto;z-index:40}
+.overlay.open{display:flex}
+.dialog{
+  width:min(1280px,100%);margin:auto;border-radius:34px;border:1px solid rgba(255,255,255,.08);
+  background:
+    radial-gradient(circle at top right, rgba(210,131,71,.11), transparent 18%),
+    radial-gradient(circle at top left, rgba(30,215,96,.12), transparent 22%),
+    linear-gradient(180deg, rgba(25,30,27,.98), rgba(16,20,18,.98));
+  box-shadow:0 40px 100px rgba(0,0,0,.55);padding:26px;
+}
+.dialog-header{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;margin-bottom:22px}
+.dialog-header h2{margin:14px 0 0;font:800 clamp(30px,4.5vw,48px)/1 'DM Sans',Inter,sans-serif;letter-spacing:-.04em}
+.close,.load-again{
+  border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.05);color:var(--text);cursor:pointer;
+  transition:all .18s ease;
+}
+.close{width:48px;height:48px;border-radius:50%;font-size:24px;display:grid;place-items:center;flex:0 0 auto}
+.close:hover{background:rgba(255,255,255,.1)}
+.album-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.album{
+  overflow:hidden;border-radius:28px;border:1px solid rgba(255,255,255,.08);
+  background:linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.018));
+  box-shadow:var(--shadow-soft);
+}
+.album-coverbox{position:relative;padding:18px 18px 0}
+.album-cover{
+  width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:20px;
+  background:linear-gradient(135deg,#242a27,#131715);border:1px solid rgba(255,255,255,.05)
+}
+.kind{
+  position:absolute;left:30px;top:30px;display:inline-flex;align-items:center;gap:8px;
+  padding:8px 12px;border-radius:999px;background:rgba(8,11,9,.72);backdrop-filter:blur(12px);
+  border:1px solid rgba(255,255,255,.08);color:#f6f2e8;font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase
+}
+.portrait{
+  position:absolute;right:32px;bottom:-6px;width:86px;height:86px;object-fit:cover;border-radius:50%;
+  border:4px solid rgba(18,22,19,.96);background:#1d221e;box-shadow:0 12px 30px rgba(0,0,0,.36)
+}
+.album-body{padding:20px 20px 22px}
+.artist{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--green);font-weight:800}
+.album-body h3{margin:10px 0 8px;font:800 28px/1.04 'DM Sans',Inter,sans-serif;letter-spacing:-.04em;color:#fff8ee}
+.meta{font-size:13px;color:#d1cbbe;margin-bottom:18px}
+.detail-title{
+  margin-top:16px;margin-bottom:8px;color:#fff;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase
+}
+.detail{margin:0;color:var(--muted);font-size:13px;line-height:1.8}
+.research-links,.track-links{display:flex;gap:8px;flex-wrap:wrap}
+.research-links{margin-top:6px}
+.research-links a,.track-links a,.load-again,.album-link{
+  text-decoration:none;border-radius:14px;border:1px solid rgba(255,255,255,.08);
+  background:rgba(255,255,255,.045);color:#f2ece1;padding:10px 12px;font-size:12px;font-weight:700;
+  transition:all .18s ease;
+}
+.research-links a:hover,.track-links a:hover,.load-again:hover{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.16)}
+.track-hint{margin:0 0 12px}
+.tracklist{
+  margin-top:10px;border-radius:20px;border:1px solid rgba(255,255,255,.08);
+  background:rgba(255,255,255,.03);padding:14px;
+}
+.tracks-loading,.track-error{color:#d7d1c5;font-size:13px;line-height:1.7}
+.tracks-head{margin-bottom:12px;color:#fff;font-size:12px;font-weight:700;letter-spacing:.05em}
+.track-items{margin:0;padding:0 0 0 18px;display:grid;gap:12px}
+.track-items li{padding-left:4px}
+.track-name{font-size:13px;line-height:1.45;color:#f5efe4;margin-bottom:6px}
+.catalog-note{margin:12px 0 0}
+.spacer{height:16px}
+.album-link{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;
+  background:linear-gradient(135deg,var(--green), #17bc53 52%, #3ee37e 100%);
+  color:#08100a;border:none;padding:14px 18px;border-radius:16px;box-shadow:0 12px 30px rgba(30,215,96,.2)
+}
+.spotify-symbol{font-size:14px}
+.secondary-note{margin-top:10px}
+.done-switch{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  margin-top:18px;padding:16px 18px;border-radius:18px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.04)
+}
+.done-switch span{color:var(--muted);font-size:13px}
+.done-switch label{display:flex;align-items:center;gap:10px;color:#fff;font-size:13px;font-weight:700}
+.done-switch input{accent-color:var(--green);width:18px;height:18px}
+.noscript{
+  max-width:940px;margin:20px auto;padding:18px 20px;border-radius:18px;
+  background:rgba(210,131,71,.12);border:1px solid rgba(210,131,71,.22);color:#ffe6d3
+}
+@media (max-width:1200px){
+  .album-grid{grid-template-columns:1fr 1fr}
+  .cal{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:920px){
+  .wrap{padding:0 20px}
+  .hero{padding:34px 22px 28px;border-radius:28px}
+  .facts,.insights,.cal,.album-grid{grid-template-columns:1fr 1fr}
+  .section-head,.done-switch{align-items:flex-start}
+}
+@media (max-width:640px){
+  .nav,.section-head,.dialog-header,.done-switch{flex-direction:column;align-items:flex-start}
+  .facts,.insights,.cal,.album-grid{grid-template-columns:1fr}
+  .dialog{padding:18px}
+  .overlay{padding:12px}
+  .portrait{width:72px;height:72px;right:26px}
+  .album-body h3{font-size:24px}
+  .day{min-height:220px}
+  .footer{padding-inline:20px}
+}
+
+</style></head><body>
+<header class="top"><div class="wrap nav"><div class="brand"><span class="brand-mark">♫</span>Ноябрь звучит</div><div class="edition">Твой музыкальный адвент · 2026</div></div></header>
+<main class="wrap"><section class="hero"><div class="eyebrow">16 дней · 48 альбомов · одно новое впечатление каждый день</div><h1>Осень, которую<br><em>можно услышать.</em></h1><p class="lead">Персональный альбомный адвент с 15 по 30 ноября 2026 года. Каждый день — три музыкальных маршрута: близкий твоему вкусу, легендарный для истории музыки и неожиданный, чтобы услышать что-то новое.</p><div class="hero-actions"><a href="#calendar" class="btn primary">Открыть календарь ↗</a><button class="btn" id="random">Удиви меня ↗</button></div></section>
+<div class="facts"><div class="fact"><b>354</b><span>трека в исходной коллекции</span></div><div class="fact"><b>16</b><span>дней ноября</span></div><div class="fact"><b>48</b><span>разных альбомов</span></div><div class="fact"><b>3</b><span>ракурса на музыку ежедневно</span></div></div>
+<section><div class="section-head"><h2>Твой музыкальный портрет</h2><p>Основан на списке любимых треков, девяти любимых альбомах и статистике артистов. Начало списка — самые свежие добавления.</p></div><div class="insights"><article class="insight"><div class="num">01 / ЧТО СЕЙЧАС В ЦЕНТРЕ</div><h3>Истории важнее жанров</h3><p>Noize MC, ЛСП, MACAN, Markul, Lizer и Макс Корж объединяют мелодичность, личные тексты, города, отношения и поиск себя. В новых добавлениях много эмоционального русскоязычного рэпа и попа.</p></article><article class="insight"><div class="num">02 / ЗНАКОМЫЙ ФУНДАМЕНТ</div><h3>Хиты с большим звуком</h3><p>В более старых треках заметны Eminem, Kanye West, Queen, Scorpions, Rihanna, Imagine Dragons и The Weeknd. Тебе близки сильные припевы, выразительный вокал и эффектные аранжировки.</p></article><article class="insight"><div class="num">03 / КУДА РАСТИ</div><h3>Глубже и смелее</h3><p>Fontaines D.C. и Kendrick Lamar уже появились среди твоих симпатий. От них маршрут ведёт к постпанку, трип-хопу, арт-рэпу, инди-фолку, соулу и экспериментальному попу.</p></article></div></section>
+<section id="calendar"><div class="section-head"><h2>Календарь открытий</h2><p>Нажми на дату, чтобы открыть три альбома, прочитать истории и перейти к прослушиванию. Отмечай завершённые дни — отметки сохранятся в этом браузере.</p></div><div class="calendar-controls"><div class="filters"><button class="filter active" data-filter="all">Все дни</button><button class="filter" data-filter="future">Впереди</button><button class="filter" data-filter="done">Прослушано</button></div><div class="progress">Прослушано: <strong id="progress">0 / 16</strong> дней</div></div><div class="cal" id="days"></div><p class="method"><b>Как устроен выбор:</b> «Под твои вкусы» — наиболее близкий релиз; «Веха музыки» — альбом с историческим влиянием; «За горизонтом» — осознанный жанровый шаг в сторону. Рекомендации не повторяют друг друга. Даты выпусков показаны с точностью до года, чтобы не приписывать релизам непроверенные числа и месяцы. Обложки и фото подгружаются из музыкальных каталогов при наличии интернет-соединения; часть ссылок ведёт к поиску точного альбома в Spotify, если прямая ссылка не установлена.</p></section></main>
+<footer class="wrap footer"><span>Ноябрь звучит · 15—30 ноября 2026</span><span>Собрано по личной коллекции · эстетика поздней осени</span></footer>
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="Альбомы дня"><div class="dialog"><div class="dialog-header"><div><div class="eyebrow">Три звуковые истории · ноябрь 2026</div><h2 id="dialog-title"></h2></div><button id="close" class="close" aria-label="Закрыть">×</button></div><div id="album-grid" class="album-grid"></div><div class="done-switch"><span>Слушай в удобном порядке — или все три альбома подряд.</span><label><input type="checkbox" id="done"> День прослушан</label></div></div></div>
+<noscript><div class="noscript">Для работы интерактивного календаря и загрузки изображений нужен JavaScript.</div></noscript>
+<script>
+const albums=[{"day":15,"type":0,"artist":"Noize MC","title":"Не все дома","year":"2025","genre":"Русский альтернативный рэп","about":"Личный и общественный дневник: тревога, усталость, надежда и поиск опоры.","significance":"Альбом зрелого Noize MC с сочетанием острых наблюдений, мелодий и сюжетных текстов.","fit":"Noize MC — твой самый прослушиваемый артист; в избранном есть «Причины для радости» и «Обломки чувств».","expand":"Рекомендуемый старт: «Причины для радости», «Обломки чувств».","spotify":"https://open.spotify.com/album/65zEqtYQKXLpdVZ22yqpyO","direct":true,"cover":"","portrait":"","lang":"ru"},{"day":15,"type":1,"artist":"Kendrick Lamar","title":"good kid, m.A.A.d city","year":"2012","genre":"Концептуальный хип-хоп","about":"История подростка в Комптоне: дружба, давление улицы и взросление.","significance":"Канонический кинематографичный рэп-альбом с персонажами и сквозным повествованием.","fit":"Kendrick уже отмечен в твоих симпатиях, а сюжетный рэп близок любви к Oxxxymiron.","expand":"Слушай целиком и по порядку: это почти фильм в аудиоформате.","spotify":"https://open.spotify.com/search/Kendrick%20Lamar%20good%20kid%2C%20m.A.A.d%20city","direct":false,"cover":"","portrait":"","review":{"label":"Pitchfork — рецензия Джейсона Грина","url":"https://pitchfork.com/reviews/albums/17253-good-kid-maad-city/"},"lang":"foreign"},{"day":15,"type":2,"artist":"Fontaines D.C.","title":"Romance","year":"2024","genre":"Постпанк / альтернативный рок","about":"Беспокойная любовь, отчуждение и странная романтика современного города.","significance":"Резкая смена звуковой палитры группы: от постпанка к тревожному альтернативному поп-року.","fit":"У тебя есть «Starburster»: теперь можно раскрыть контекст этой песни.","expand":"Открывает путь от рок-хитов к мрачному, экспериментальному гитарному звучанию.","spotify":"https://open.spotify.com/album/1eKVHMQJt9UVkuOb4gE3wy","direct":true,"cover":"","portrait":"","review":{"label":"Pitchfork — обзор Romance","url":"https://pitchfork.com/reviews/albums/fontaines-dc-romance/"},"lang":"foreign"},{"day":16,"type":0,"artist":"ЛСП","title":"Magic City","year":"2020","genre":"Мелодичный рэп / трэп","about":"Пороки большого города, соблазн успеха и расплата за иллюзии.","significance":"Одна из ключевых глав вымышленного мира ЛСП с кинематографичной атмосферой.","fit":"ЛСП часто встречается среди недавних добавлений, включая «Герой» и «Шиншиллы».","expand":"Слушай как музыкальную историю, а не набор синглов.","spotify":"https://open.spotify.com/search/%D0%9B%D0%A1%D0%9F%20Magic%20City","direct":false,"cover":"","portrait":"","lang":"ru"},{"day":16,"type":1,"artist":"Kanye West","title":"My Beautiful Dark Twisted Fantasy","year":"2010","genre":"Арт-рэп","about":"Слава, эго, вина, любовь и саморазрушение в грандиозных декорациях.","significance":"Один из наиболее влиятельных и амбициозных хип-хоп-релизов 2010-х.","fit":"«Stronger» и «Heartless» уже у тебя в списке; здесь масштаб оркестровее.","expand":"Учит воспринимать рэп как сложную альбомную композицию.","spotify":"https://open.spotify.com/search/Kanye%20West%20My%20Beautiful%20Dark%20Twisted%20Fantasy","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":16,"type":2,"artist":"Massive Attack","title":"Mezzanine","year":"1998","genre":"Трип-хоп","about":"Ночные страхи, зависимость и отчуждение поверх гипнотических басов.","significance":"Опорная пластинка тёмного трип-хопа; важна для электронной и альтернативной музыки.","fit":"Меланхолия Billie Eilish и The Weeknd здесь становится медленнее и мрачнее.","expand":"Знакомит с трип-хопом и минималистичной драматургией.","spotify":"https://open.spotify.com/search/Massive%20Attack%20Mezzanine","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":17,"type":0,"artist":"Макс Корж","title":"Жить в кайф","year":"2013","genre":"Поп-рэп / инди-поп","about":"Молодость, свобода, дружба и желание жить по собственным правилам.","significance":"Прорывной альбом с гимнами поколения и сильным концертным зарядом.","fit":"В избранном есть «Жить в кайф», «Горы по колено» и другие песни Коржа.","expand":"Обрати внимание на сочетание рэпа, гитар и танцевальных ритмов.","spotify":"https://open.spotify.com/search/%D0%9C%D0%B0%D0%BA%D1%81%20%D0%9A%D0%BE%D1%80%D0%B6%20%D0%96%D0%B8%D1%82%D1%8C%20%D0%B2%20%D0%BA%D0%B0%D0%B9%D1%84","direct":false,"cover":"","portrait":"","lang":"ru"},{"day":17,"type":1,"artist":"Eminem","title":"The Marshall Mathers LP","year":"2000","genre":"Хип-хоп","about":"Провокационные персонажи, медийная истерия и противоречия славы.","significance":"Один из определяющих рэп-альбомов начала XXI века; тексты местами намеренно шокирующие.","fit":"Ты сохранял Eminem — от «Not Afraid» до «Lucky You».","expand":"Показывает влияние сторителлинга и персонажей на современный рэп.","spotify":"https://open.spotify.com/search/Eminem%20The%20Marshall%20Mathers%20LP","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":17,"type":2,"artist":"Bon Iver","title":"For Emma, Forever Ago","year":"2007","genre":"Инди-фолк","about":"Одиночество, разрыв отношений и медленное эмоциональное восстановление.","significance":"Камерный фолк-релиз, прославивший уязвимый фальцет и домашнее звучание.","fit":"Подходит к твоей стороне, которая любит Lizer и грустные лиричные песни.","expand":"Никаких тяжёлых битов: здесь эмоцию несут голос, тишина и акустика.","spotify":"https://open.spotify.com/search/Bon%20Iver%20For%20Emma%2C%20Forever%20Ago","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":18,"type":0,"artist":"Billie Eilish","title":"HIT ME HARD AND SOFT","year":"2024","genre":"Альтернативный поп","about":"Притяжение, уязвимость, желание и изменчивость личных отношений.","significance":"Альбом с плавными переходами и необычными аранжировками, задуманный как цельное прослушивание.","fit":"Два прежних альбома Billie в любимых: новый материал — логичное продолжение.","expand":"Замечай смены темпа внутри песен и звуковые детали.","spotify":"https://open.spotify.com/album/7aJuG4TFXa2hmE4z1yxc3n","direct":true,"cover":"","portrait":"","review":{"label":"The Guardian — рецензия","url":"https://www.theguardian.com/music/article/2024/may/16/billie-eilish-hit-me-hard-and-soft-review"},"lang":"foreign"},{"day":18,"type":1,"artist":"Radiohead","title":"OK Computer","year":"1997","genre":"Арт-рок","about":"Технологическая тревога, одиночество и обезличенный современный мир.","significance":"Эталон концептуального альтернативного рока конца 1990-х.","fit":"Твои интересы к сильным эмоциям и атмосферности легко переносятся сюда.","expand":"Открывает нестандартные структуры и сложную гитарную архитектуру.","spotify":"https://open.spotify.com/search/Radiohead%20OK%20Computer","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":18,"type":2,"artist":"Portishead","title":"Dummy","year":"1994","genre":"Трип-хоп / даунтемпо","about":"Неуверенность и отчуждение в пространстве кинематографических битов.","significance":"Пластинка, сформировавшая канон бристольского трип-хопа.","fit":"Если нравится интимность Billie Eilish, эта музыка даст ей ретро-нуарную форму.","expand":"Знакомит с семплированием, джазовой фактурой и медленным грувом.","spotify":"https://open.spotify.com/search/Portishead%20Dummy","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":19,"type":0,"artist":"MACAN","title":"12","year":"2022","genre":"Русский мелодичный рэп","about":"Улица, выбор, отношения, верность и взросление.","significance":"Характерный для MACAN автобиографичный рэп со смесью жёсткой подачи и мелодики.","fit":"MACAN — один из самых частых артистов в твоём списке последних добавлений.","expand":"Прислушайся к контрасту речитатива и напевных припевов.","spotify":"https://open.spotify.com/search/MACAN%2012","direct":false,"cover":"","portrait":"","lang":"ru"},{"day":19,"type":1,"artist":"Travis Scott","title":"ASTROWORLD","year":"2018","genre":"Психоделический трэп","about":"Звуковой парк аттракционов: слава, город, ночная жизнь и эйфория.","significance":"Важный для трэпа альбом с многослойным продакшеном и неожиданными переходами.","fit":"У тебя есть «SAY MY GRACE» и другие треки с Travis Scott.","expand":"Показывает, насколько пространственным и психоделическим бывает трэп.","spotify":"https://open.spotify.com/search/Travis%20Scott%20ASTROWORLD","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":19,"type":2,"artist":"Little Simz","title":"Sometimes I Might Be Introvert","year":"2021","genre":"Британский альтернативный хип-хоп","about":"Самоидентичность, семья, страхи и общественные роли.","significance":"Широкий по звучанию альбом с оркестровками, соулом и мощным сторителлингом.","fit":"Любовь к содержательному рэпу Noize MC и Oxxxymiron — хорошая точка входа.","expand":"Расширяет представление о рэп-аранжировке и британской сцене.","spotify":"https://open.spotify.com/search/Little%20Simz%20Sometimes%20I%20Might%20Be%20Introvert","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":20,"type":0,"artist":"Noize MC","title":"Выход в город","year":"2021","genre":"Альтернативный рэп / рок","about":"Человек внутри кризисного общества: память, свобода и попытка сохранить себя.","significance":"Концептуальный и разножанровый релиз; здесь есть твой «Вояджер-1».","fit":"Твой лидер по времени прослушивания и уже знакомый сингл.","expand":"Стоит слушать подряд: темы перекликаются от трека к треку.","spotify":"https://open.spotify.com/album/2K9w7i2R1GckLBFCxZEdlm","direct":true,"cover":"","portrait":"","lang":"ru"},{"day":20,"type":1,"artist":"Linkin Park","title":"Hybrid Theory","year":"2000","genre":"Ню-метал","about":"Внутренний конфликт, ярость, отчуждение и эмоциональная уязвимость.","significance":"Один из самых успешных и знаковых альбомов ню-метала.","fit":"Зайдёт через энергию Imagine Dragons, Eminem и эмоциональные припевы.","expand":"Показывает гибрид рэпа, тяжёлых гитар и электроники.","spotify":"https://open.spotify.com/search/Linkin%20Park%20Hybrid%20Theory","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":20,"type":2,"artist":"IDLES","title":"Joy as an Act of Resistance.","year":"2018","genre":"Постпанк / панк-рок","about":"Токсичная маскулинность, социальное давление и солидарность.","significance":"Знаковая работа современной британской постпанк-волны.","fit":"Если Fontaines D.C. понравится, здесь будет более прямой и жёсткий звук.","expand":"Открывает нервный политический панк и экспрессивную вокальную манеру.","spotify":"https://open.spotify.com/search/IDLES%20Joy%20as%20an%20Act%20of%20Resistance.","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":21,"type":0,"artist":"The Weeknd","title":"Dawn FM","year":"2022","genre":"Синт-поп / R&B","about":"Воображаемое радиопутешествие между жизнью и загробным ожиданием.","significance":"Концептуальный ретро-футуристический альбом с эстетикой радиоэфира.","fit":"After Hours есть в любимых альбомах, а «Take My Breath» — в треках.","expand":"Лови отсылки к диско, 1980-м и радиовставки.","spotify":"https://open.spotify.com/search/The%20Weeknd%20Dawn%20FM","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":21,"type":1,"artist":"Daft Punk","title":"Discovery","year":"2001","genre":"Френч-хаус","about":"Романтизированная юность, танец и футуристическая ностальгия.","significance":"Ключевой электронный поп-альбом, повлиявший на танцевальную музыку XXI века.","fit":"Твой интерес к The Weeknd и динамичному попу делает его доступным.","expand":"Открывает френч-хаус, фильтрованное диско и концепцию визуального альбома.","spotify":"https://open.spotify.com/search/Daft%20Punk%20Discovery","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":21,"type":2,"artist":"Jessie Ware","title":"What's Your Pleasure?","year":"2020","genre":"Диско / дэнс-поп","about":"Близость, ночная свобода и взрослая романтика на танцполе.","significance":"Один из заметных релизов современного возрождения диско.","fit":"Dua Lipa, Zivert и The Weeknd — удобные музыкальные мосты.","expand":"Даёт более утончённую и грувовую сторону современного попа.","spotify":"https://open.spotify.com/search/Jessie%20Ware%20What%27s%20Your%20Pleasure%3F","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":22,"type":0,"artist":"Монеточка","title":"Декоративно-прикладное искусство","year":"2020","genre":"Инди-поп / авторская песня","about":"Взросление, тревожность и наблюдение за странностями повседневности.","significance":"Остроумные тексты и выразительные поп-аранжировки продолжают линию её дебюта.","fit":"«Раскраски для взрослых» у тебя среди любимых альбомов.","expand":"Замечай, как бытовые детали превращаются в большие истории.","spotify":"https://open.spotify.com/search/%D0%9C%D0%BE%D0%BD%D0%B5%D1%82%D0%BE%D1%87%D0%BA%D0%B0%20%D0%94%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE-%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%BE","direct":false,"cover":"","portrait":"","lang":"ru"},{"day":22,"type":1,"artist":"Земфира","title":"Прости меня моя любовь","year":"2000","genre":"Русский рок","about":"Отношения, тоска, нервная свобода и самоопределение.","significance":"Один из важнейших русскоязычных рок-альбомов рубежа веков.","fit":"Тебе близка эмоциональная прямота и песенные истории.","expand":"Показывает корни современной русскоязычной альтернативной лирики.","spotify":"https://open.spotify.com/search/%D0%97%D0%B5%D0%BC%D1%84%D0%B8%D1%80%D0%B0%20%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%B8%20%D0%BC%D0%B5%D0%BD%D1%8F%20%D0%BC%D0%BE%D1%8F%20%D0%BB%D1%8E%D0%B1%D0%BE%D0%B2%D1%8C","direct":false,"cover":"","portrait":"","lang":"ru"},{"day":22,"type":2,"artist":"Florence + The Machine","title":"Dance Fever","year":"2022","genre":"Арт-поп / инди-рок","about":"Тело, сцена, страхи, творческий кризис и освобождение через танец.","significance":"Театральный, почти ритуальный альбом с яркой рок-поп-драматургией.","fit":"После Billie и Adele здесь найдётся мощная вокальная эмоция.","expand":"Расширяет диапазон до барочной, хоровой и фолковой образности.","spotify":"https://open.spotify.com/search/Florence%20%2B%20The%20Machine%20Dance%20Fever","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":23,"type":0,"artist":"Post Malone","title":"Hollywood's Bleeding","year":"2019","genre":"Поп-рэп / альтернативный поп","about":"Внешний успех и внутреннее одиночество, любовь и зависимость от внимания.","significance":"Влиятельный кроссовер рэпа, попа и гитарной музыки.","fit":"Ты добавил и заглавный трек, и «Take What You Want».","expand":"Обрати внимание, как стираются границы хип-хопа и рока.","spotify":"https://open.spotify.com/search/Post%20Malone%20Hollywood%27s%20Bleeding","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":23,"type":1,"artist":"Nirvana","title":"Nevermind","year":"1991","genre":"Гранж","about":"Отчуждение, внутреннее напряжение и бунт против ожиданий.","significance":"Альбом, превративший альтернативный рок в массовую культуру.","fit":"Тебе близка взрывная эмоциональность Palaye Royale и Måneskin.","expand":"Знакомит с гранжем и эстетикой несовершенного звучания.","spotify":"https://open.spotify.com/search/Nirvana%20Nevermind","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":23,"type":2,"artist":"Nothing But Thieves","title":"Moral Panic","year":"2020","genre":"Альтернативный рок","about":"Социальная тревога, цифровая жизнь и личные кризисы.","significance":"Сильное современное гитарное звучание с диапазонным вокалом.","fit":"Подойдёт через Imagine Dragons, Måneskin и драматичные припевы.","expand":"Продвигает от радиорока к более напряжённому альтернативному року.","spotify":"https://open.spotify.com/search/Nothing%20But%20Thieves%20Moral%20Panic","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":24,"type":0,"artist":"Oxxxymiron","title":"Красота и Уродство","year":"2021","genre":"Концептуальный рэп","about":"Биография, конфликт с собой, культурные коды и общественные противоречия.","significance":"Большой нарративный рэп-альбом с многослойными текстами.","fit":"В избранном есть «Город под подошвой», «Где нас нет» и «Konstrukt».","expand":"Читай тексты параллельно: здесь много внутренних отсылок.","spotify":"https://open.spotify.com/search/Oxxxymiron%20%D0%9A%D1%80%D0%B0%D1%81%D0%BE%D1%82%D0%B0%20%D0%B8%20%D0%A3%D1%80%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE","direct":false,"cover":"","portrait":"","lang":"ru"},{"day":24,"type":1,"artist":"Kendrick Lamar","title":"To Pimp a Butterfly","year":"2015","genre":"Джаз-рэп / фанк","about":"Раса, идентичность, вина выжившего и личная ответственность.","significance":"Одна из важнейших концептуальных хип-хоп-работ десятилетия.","fit":"Тебе уже понравился Kendrick; интерес к смысловому рэпу делает выбор закономерным.","expand":"Слушай, как джаз, фанк и spoken word меняют структуру рэпа.","spotify":"https://open.spotify.com/search/Kendrick%20Lamar%20To%20Pimp%20a%20Butterfly","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":24,"type":2,"artist":"Tyler, The Creator","title":"IGOR","year":"2019","genre":"Альтернативный R&B / арт-рэп","about":"Любовный треугольник, ревность и отпускание человека.","significance":"Жанрово свободная концептуальная пластинка с необычной вокальной обработкой.","fit":"Эмоции ЛСП и The Weeknd здесь выражены через непривычные тембры.","expand":"Размывает границу между рэпом, соулом и синтезаторным попом.","spotify":"https://open.spotify.com/search/Tyler%2C%20The%20Creator%20IGOR","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":25,"type":0,"artist":"Måneskin","title":"RUSH!","year":"2023","genre":"Глэм-рок / поп-рок","about":"Влечение, независимость, слава и сценическая дерзость.","significance":"Альбом международного прорыва группы после успеха её рок-синглов.","fit":"В твоём списке «Supermodel», «Baby Said» и «I Wanna Be Your Slave».","expand":"Сравни современную рок-провокацию с классическим глэмом.","spotify":"https://open.spotify.com/search/M%C3%A5neskin%20RUSH%21","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":25,"type":1,"artist":"Queen","title":"A Night at the Opera","year":"1975","genre":"Арт-рок / классический рок","about":"Театральные истории, ирония, любовь и музыкальные фантазии.","significance":"Знаменитый альбом с «Bohemian Rhapsody» и смелой студийной работой.","fit":"Queen уже входит в твой старый музыкальный фундамент.","expand":"Показывает, как рок может быть почти оперным спектаклем.","spotify":"https://open.spotify.com/search/Queen%20A%20Night%20at%20the%20Opera","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":25,"type":2,"artist":"Black Country, New Road","title":"Ants From Up There","year":"2022","genre":"Арт-рок / камерный инди","about":"Близость, потеря и неустойчивость отношений в масштабных композициях.","significance":"Высоко оценённый современный арт-рок с духовыми и камерными аранжировками.","fit":"Подходит, если захочется усилить драму Måneskin, но убрать прямолинейные хуки.","expand":"Открывает длинные формы, построк и разговорно-театральный вокал.","spotify":"https://open.spotify.com/search/Black%20Country%2C%20New%20Road%20Ants%20From%20Up%20There","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":26,"type":0,"artist":"Markul","title":"Sense of Human","year":"2021","genre":"Мелодичный хип-хоп","about":"Самоощущение, отчуждение, успех и отношения в сумрачной городской среде.","significance":"Личная и атмосферная работа с детальным современным продакшеном.","fit":"Среди свежих треков есть «Осадки» и «Город серой готики» с Markul.","expand":"Здесь особенно важны атмосфера и мелодические крючки.","spotify":"https://open.spotify.com/search/Markul%20Sense%20of%20Human","direct":false,"cover":"","portrait":"","lang":"ru"},{"day":26,"type":1,"artist":"Frank Ocean","title":"Blonde","year":"2016","genre":"Альтернативный R&B","about":"Память, любовь, идентичность и расставание.","significance":"Канонический альбом 2010-х, изменивший ожидания от R&B и поп-повествования.","fit":"Через The Weeknd и Billie можно легко войти в его эмоциональную интонацию.","expand":"Учит слушать минимализм, паузы и нелинейную структуру.","spotify":"https://open.spotify.com/search/Frank%20Ocean%20Blonde","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":26,"type":2,"artist":"James Blake","title":"Overgrown","year":"2013","genre":"Электронный соул / постдабстеп","about":"Уязвимость и близость в пространстве разреженной электроники.","significance":"Ключевая работа соединения авторской песни, соула и британской клубной сцены.","fit":"Тебе может понравиться ночная атмосфера The Weeknd без привычного поп-ритма.","expand":"Расширяет музыкальный слух к тишине, суббасу и нетипичным гармониям.","spotify":"https://open.spotify.com/search/James%20Blake%20Overgrown","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":27,"type":0,"artist":"Dua Lipa","title":"Future Nostalgia","year":"2020","genre":"Диско-поп","about":"Уверенность, романтика и удовольствие от движения.","significance":"Один из определяющих поп-альбомов ретродиско-волны 2020-х.","fit":"У тебя в избранном «Physical» и «Levitating».","expand":"Исследуй цельное диско-звучание за пределами синглов.","spotify":"https://open.spotify.com/search/Dua%20Lipa%20Future%20Nostalgia","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":27,"type":1,"artist":"Michael Jackson","title":"Thriller","year":"1982","genre":"Поп / фанк / R&B","about":"Любовь, страх, танец и яркая поп-драматургия.","significance":"Один из самых успешных и влиятельных поп-альбомов в истории.","fit":"Твои любимые танцевальные поп-хиты многим обязаны этому подходу.","expand":"Показывает классическую ритм-секцию и кроссовер попа с роком.","spotify":"https://open.spotify.com/search/Michael%20Jackson%20Thriller","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":27,"type":2,"artist":"Charli xcx","title":"BRAT","year":"2024","genre":"Электропоп / клубная музыка","about":"Самооценка, вечеринки, зависть, дружба и внутренние противоречия.","significance":"Один из самых обсуждаемых поп-релизов 2024 года, популяризировавший резкую клубную эстетику.","fit":"От Dua Lipa переход будет понятным, но звук заметно грубее и смелее.","expand":"Открывает hyperpop-приёмы, клубную деконструкцию и ироничную откровенность.","spotify":"https://open.spotify.com/search/Charli%20xcx%20BRAT","direct":false,"cover":"","portrait":"","review":{"label":"Pitchfork — обзор BRAT","url":"https://pitchfork.com/reviews/albums/charli-xcx-brat/"},"lang":"foreign"},{"day":28,"type":0,"artist":"Imagine Dragons","title":"Evolve","year":"2017","genre":"Альтернативный поп-рок","about":"Перемены, уязвимость и движение вперёд в масштабных гимнах.","significance":"Коммерчески важный релиз эпохи стадионного альтернативного поп-рока.","fit":"«Believer» может быть знаком, а в избранном есть «Natural» и «Warriors».","expand":"Прислушайся к перкуссионным паттернам и большим припевам.","spotify":"https://open.spotify.com/search/Imagine%20Dragons%20Evolve","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":28,"type":1,"artist":"Coldplay","title":"A Rush of Blood to the Head","year":"2002","genre":"Альтернативный рок","about":"Любовь, сожаление, конфликт и надежда в меланхоличном звучании.","significance":"Один из ключевых британских гитарных поп-рок-альбомов 2000-х.","fit":"Подходит под твою любовь к эмоциональным и запоминающимся мелодиям.","expand":"Показывает более тонкую и камерную сторону стадионного рока.","spotify":"https://open.spotify.com/search/Coldplay%20A%20Rush%20of%20Blood%20to%20the%20Head","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":28,"type":2,"artist":"Twenty One Pilots","title":"Trench","year":"2018","genre":"Альтернативный поп / рэп-рок","about":"Психологическое давление, побег и сопротивление в вымышленном мире.","significance":"Концептуальная пластинка с собственным лором и смешением жанров.","fit":"Близка одновременная любовь к рэпу, электронике и Imagine Dragons.","expand":"Расширяет представление о том, как строят музыкальную вселенную.","spotify":"https://open.spotify.com/search/Twenty%20One%20Pilots%20Trench","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":29,"type":0,"artist":"ЛСП","title":"Tragic City","year":"2017","genre":"Концептуальный трэп / поп-рэп","about":"Темная сторона любви и соблазнов вымышленного мегаполиса.","significance":"Ключевая глава музыкального мира ЛСП с продуманной драматургией.","fit":"У тебя много новых песен ЛСП и интерес к кинематографичным текстам.","expand":"Сравни с Magic City: смысл альбома сильнее в контексте цикла.","spotify":"https://open.spotify.com/search/%D0%9B%D0%A1%D0%9F%20Tragic%20City","direct":false,"cover":"","portrait":"","lang":"ru"},{"day":29,"type":1,"artist":"Pink Floyd","title":"The Dark Side of the Moon","year":"1973","genre":"Прогрессивный рок","about":"Время, деньги, смерть, безумие и давление современной жизни.","significance":"Один из самых известных концептуальных альбомов рок-истории.","fit":"Тяга к цельным атмосферным релизам The Weeknd здесь проявляется иначе.","expand":"Показывает длинную форму, звуковой дизайн и бесшовные переходы.","spotify":"https://open.spotify.com/search/Pink%20Floyd%20The%20Dark%20Side%20of%20the%20Moon","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":29,"type":2,"artist":"Gorillaz","title":"Demon Days","year":"2005","genre":"Альтернативный поп / хип-хоп","about":"Мрачные городские образы, политическая тревога и надежда.","significance":"Жанровый гибрид с виртуальной группой, рэпом, попом и электроникой.","fit":"Твой вкус соединяет рок и рэп — это почти идеальная точка пересечения.","expand":"Открывает даб, альтернативный хип-хоп и концепцию виртуальной группы.","spotify":"https://open.spotify.com/search/Gorillaz%20Demon%20Days","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":30,"type":0,"artist":"Скриптонит","title":"Дом с нормальными явлениями","year":"2015","genre":"Альтернативный хип-хоп","about":"Ночные улицы, взросление, потерянность и личные противоречия.","significance":"Один из заметнейших русскоязычных рэп-дебютов 2010-х с самобытной подачей.","fit":"Зайдёт через MACAN, Markul, ЛСП и любовь к густой атмосфере.","expand":"Показывает необычный флоу, живые инструменты и кинематографичный продакшен.","spotify":"https://open.spotify.com/search/%D0%A1%D0%BA%D1%80%D0%B8%D0%BF%D1%82%D0%BE%D0%BD%D0%B8%D1%82%20%D0%94%D0%BE%D0%BC%20%D1%81%20%D0%BD%D0%BE%D1%80%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%BC%D0%B8%20%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8","direct":false,"cover":"","portrait":"","lang":"ru"},{"day":30,"type":1,"artist":"Amy Winehouse","title":"Back to Black","year":"2006","genre":"Ретро-соул / R&B","about":"Болезненная любовь, ревность, самоирония и саморазрушение.","significance":"Поворотный альбом возрождения ретро-соула в поп-музыке 2000-х.","fit":"Тебе близка вокальная эмоциональность Adele и Rihanna.","expand":"Возвращает к корням соула, джаза и звучанию живой группы.","spotify":"https://open.spotify.com/search/Amy%20Winehouse%20Back%20to%20Black","direct":false,"cover":"","portrait":"","lang":"foreign"},{"day":30,"type":2,"artist":"Sufjan Stevens","title":"Carrie & Lowell","year":"2015","genre":"Инди-фолк","about":"Память о матери, утрата, семья и принятие боли.","significance":"Камерный, очень личный альбом, ставший эталоном исповедального инди-фолка.","fit":"Лиричность Lizer и Billie найдёт здесь почти абсолютную тишину.","expand":"Максимально расширяет привычку слушать музыку без громких битов и припевов.","spotify":"https://open.spotify.com/search/Sufjan%20Stevens%20Carrie%20%26%20Lowell","direct":false,"cover":"","portrait":"","lang":"foreign"}];
+const weekdays=['воскресенье','понедельник','вторник','среда','четверг','пятница','суббота'];
+const names=['Под твои вкусы','Веха музыки','За горизонтом'];
+let selected=15,filter='all';
+const stored=()=>{try{return JSON.parse(localStorage.getItem('november-advent-2026')||'[]')}catch{return []}};
+let finished=new Set(stored());
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dataByDay=d=>albums.filter(a=>a.day===d);
+function placeholder(t){const colors=[['#b26e4d','#e1bc91'],['#64715d','#c5baa0'],['#7d5d60','#d2b8a2'],['#9d783e','#e4c69c']];const c=colors[t.length%4];const initials=t.split(/\s+/).slice(0,2).map(x=>x[0]||'').join('').toUpperCase();const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="${c[0]}"/><stop offset="1" stop-color="${c[1]}"/></linearGradient></defs><rect width="400" height="400" fill="url(#g)"/><circle cx="320" cy="65" r="170" fill="#fff" opacity=".09"/><circle cx="80" cy="335" r="170" fill="#fff" opacity=".07"/><text x="200" y="220" font-family="Georgia" font-size="95" text-anchor="middle" fill="#fff" opacity=".8">${initials.replace(/&/g,'')}</text></svg>`;return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)}
+function cover(a){return a.cover||placeholder(a.title)}function portrait(a){return a.portrait||placeholder(a.artist)}
+function updateProgress(){document.getElementById('progress').textContent=`${finished.size} / 16`}
+function renderCalendar(){const el=document.getElementById('days');el.innerHTML='';for(let d=15;d<=30;d++){if(filter==='done'&&!finished.has(d)||filter==='future'&&finished.has(d))continue;const day=dataByDay(d),dt=new Date(2026,10,d);const article=document.createElement('article');article.className='day'+(d===15?' is-today':'')+(finished.has(d)?' is-done':'');article.innerHTML=`<div class="day-top"><div><div class="date-num">${d}<span style="font-size:20px;letter-spacing:0">/11</span></div><div class="weekday">${weekdays[dt.getDay()]}</div></div>${d===15?'<span class="day-badge">СТАРТ</span>':''}</div><div class="record-stack">${day.map(a=>`<img class="mini-cover" alt="Обложка: ${esc(a.title)}" data-cover="${esc(a.day)}-${a.type}" src="${cover(a)}" loading="lazy">`).join('')}</div><div class="day-titles">${day.map((a,i)=>`<div title="${esc(a.title)}"><b>0${i+1}</b>${esc(a.title)}</div>`).join('')}</div><button type="button" class="day-action" aria-label="Открыть ${d} ноября"><span>Открыть день</span><span>↗</span></button>`;article.querySelector('button').addEventListener('click',()=>openDay(d));el.appendChild(article)}updateProgress()}
+function renderDialog(){document.getElementById('dialog-title').textContent=`${selected} ноября`;
+document.getElementById('album-grid').innerHTML=dataByDay(selected).map(a=>`<article class="album"><div class="album-coverbox"><img class="album-cover" data-detailcover="${a.day}-${a.type}" src="${cover(a)}" alt="Обложка альбома ${esc(a.title)}"><span class="kind">${names[a.type]}</span><img class="portrait" data-portrait="${a.day}-${a.type}" src="${portrait(a)}" alt="Фото или заглушка: ${esc(a.artist)}"></div><div class="album-body"><div class="artist">${esc(a.artist)}</div><h3>${esc(a.title)}</h3><div class="meta">${esc(a.year)} · ${esc(a.genre)} <span data-release="${a.day}-${a.type}"></span></div><div class="detail-title">О чём альбом</div><p class="detail">${esc(a.about)}</p><div class="detail-title">Чем знаменит</div><p class="detail">${esc(a.significance)}</p><div class="detail-title">Почему может понравиться</div><p class="detail">${esc(a.fit)}</p><div class="detail-title">Что открывает нового</div><p class="detail">${esc(a.expand)}</p><div class="detail-title">Рецензии и видеоразборы</div><div class="research-links">${a.review?`<a href="${esc(a.review.url)}" target="_blank" rel="noopener noreferrer">↗ ${esc(a.review.label)} (проверенная статья)</a>`:''}<a href="${esc(reviewSearch(a))}" target="_blank" rel="noopener noreferrer">↗ Найти статьи и рецензии</a><a href="${esc(youtubeSearch(a))}" target="_blank" rel="noopener noreferrer">▶ Найти видеоразборы на YouTube</a></div><div class="detail-title">Все песни и тексты</div><p class="track-hint">Список композиций подгружается из музыкального каталога Deezer. Для каждого трека доступны поиск текста${a.lang==='foreign'?' и поиск перевода на Amalgama Lab':''}. Поисковая ссылка не означает, что перевод или обзор уже опубликован.</p><div class="tracklist" data-tracklist="${a.day}-${a.type}"><div class="tracks-loading">Получение трек-листа…</div></div><div class="spacer"></div><a class="album-link" target="_blank" rel="noopener noreferrer" href="${esc(a.spotify)}"><span class="spotify-symbol">◉</span>${a.direct?'Открыть альбом в Spotify':'Найти альбом в Spotify'} ↗</a>${a.direct?'':'<div class="secondary-note">Поиск названия и исполнителя в Spotify</div>'}</div></article>`).join('');document.getElementById('done').checked=finished.has(selected);dataByDay(selected).forEach(loadTracks)}
+function q(url,words){return url+encodeURIComponent(words)}
+function reviewSearch(a){return q('https://www.google.com/search?q=',`"${a.artist}" "${a.title}" обзор альбома рецензия`)}
+function youtubeSearch(a){return q('https://www.youtube.com/results?search_query=',`${a.artist} ${a.title} обзор альбома разбор`)}
+function lyricsSearch(a,t){return q('https://www.google.com/search?q=',`${a.artist} "${t}" текст песни lyrics`)}
+function amalgamaSearch(a,t){return q('https://www.google.com/search?q=',`site:amalgama-lab.com/songs/ "${a.artist}" "${t}" перевод`)}
+function tracklistSearch(a){return q('https://www.google.com/search?q=',`${a.artist} ${a.title} полный треклист альбома`)}
+function trackMarkup(a,tracks){return `<div class="tracks-head">${tracks.length} композиций · версия каталога${a.release_date?' · релиз '+esc(a.release_date):''}</div><ol class="track-items">${tracks.map(t=>`<li><div class="track-name">${esc(t.title)}</div><div class="track-links"><a target="_blank" rel="noopener noreferrer" href="${esc(lyricsSearch(a,t.title))}">Текст ↗</a>${a.lang==='foreign'?`<a target="_blank" rel="noopener noreferrer" href="${esc(amalgamaSearch(a,t.title))}">Перевод · Amalgama ↗</a>`:''}</div></li>`).join('')}</ol><p class="catalog-note">Доступность текстов и переводов на сторонних сайтах не гарантирована. Состав может отличаться между стандартным и расширенным изданием.</p>`}
+function renderTrackList(a){const el=document.querySelector(`[data-tracklist="${a.day}-${a.type}"]`);if(!el)return;if(a.tracks?.length){el.innerHTML=trackMarkup(a,a.tracks);return}if(a.trackFail){el.innerHTML=`<div class="track-error">Не удалось подтвердить трек-лист в Deezer. Не подставляем случайные песни.<div class="research-links"><a target="_blank" rel="noopener noreferrer" href="${esc(tracklistSearch(a))}">Найти трек-лист вручную ↗</a><button type="button" class="load-again" data-retry="${a.day}-${a.type}">Повторить загрузку</button></div></div>`;return}el.innerHTML='<div class="tracks-loading">Получение трек-листа…</div>'}
+const tracksPending=new Set();
+function loadTracks(a){renderTrackList(a);if(a.tracks?.length||tracksPending.has(a.day+'-'+a.type)||a.trackFail)return;tracksPending.add(a.day+'-'+a.type);
+function failure(){tracksPending.delete(a.day+'-'+a.type);a.trackFail=true;renderTrackList(a)}
+function foundAlbum(id){jsonp('https://api.deezer.com/album/'+encodeURIComponent(id),result=>{if(!result||result.error)return failure();a.release_date=result.release_date||'';const dates=document.querySelector(`[data-release="${a.day}-${a.type}"]`);if(dates&&a.release_date)dates.textContent=' · дата выхода: '+a.release_date;const items=result.tracks?.data||[];if(items.length){a.tracks=items.map(v=>({title:v.title||'',no:v.track_position})).filter(v=>v.title);tracksPending.delete(a.day+'-'+a.type);renderTrackList(a);if(result.tracks?.next)loadMoreTracks(a,result.tracks.next,1);return}failure()})}
+if(a.deezerId){foundAlbum(a.deezerId);return}jsonp('https://api.deezer.com/search/album?q='+encodeURIComponent(a.artist+' '+a.title)+'&limit=20',result=>{const items=result?.data||[];items.sort((x,y)=>matchScore(y,a)-matchScore(x,a));if(!items[0]||matchScore(items[0],a)<13)return failure();a.deezerId=items[0].id;foundAlbum(a.deezerId)});setTimeout(()=>{if(tracksPending.has(a.day+'-'+a.type)&&!a.tracks){failure()}},22000)}
+function loadMoreTracks(a,url,depth){if(depth>8)return;jsonp(url,result=>{const more=result?.data||[];if(!more.length)return;a.tracks.push(...more.map(v=>({title:v.title||'',no:v.track_position})).filter(v=>v.title));renderTrackList(a);if(result.next)loadMoreTracks(a,result.next,depth+1)})}
+document.getElementById('album-grid').addEventListener('click',e=>{const btn=e.target.closest('[data-retry]');if(!btn)return;const a=albums.find(x=>`${x.day}-${x.type}`===btn.dataset.retry);if(a){a.trackFail=false;loadTracks(a)}});
+
+function openDay(d){selected=d;renderDialog();document.getElementById('overlay').classList.add('open');document.body.style.overflow='hidden'}
+function closeDay(){document.getElementById('overlay').classList.remove('open');document.body.style.overflow=''}
+document.getElementById('close').onclick=closeDay;document.getElementById('overlay').addEventListener('click',e=>{if(e.target.id==='overlay')closeDay()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDay()});document.getElementById('random').onclick=()=>openDay(15+Math.floor(Math.random()*16));document.getElementById('done').onchange=e=>{e.target.checked?finished.add(selected):finished.delete(selected);try{localStorage.setItem('november-advent-2026',JSON.stringify([...finished]))}catch{}renderCalendar()};document.querySelectorAll('.filter').forEach(b=>b.onclick=()=>{filter=b.dataset.filter;document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('active',x===b));renderCalendar()});
+renderCalendar();
+// Optional album-art/artist-portrait enrichment via public Deezer JSONP API.
+const callbacks={};let seq=0;
+function jsonp(url,fn){const name='musicAdventCB'+(++seq);const script=document.createElement('script');let settled=false;const timeout=setTimeout(()=>finish(),8500);function finish(v){if(settled)return;settled=true;clearTimeout(timeout);delete window[name];script.remove();if(v)fn(v)}window[name]=v=>finish(v);script.onerror=()=>finish();script.src=url+(url.includes('?')?'&':'?')+'output=jsonp&callback='+name;document.head.appendChild(script)}
+function matchScore(x,a){const norm=s=>String(s||'').toLocaleLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();const t=norm(a.title),v=norm(x.title),ar=norm(a.artist),xr=norm(x.artist?.name);return (v===t?10:v.includes(t)||t.includes(v)?5:0)+(xr===ar?10:xr.includes(ar)||ar.includes(xr)?3:0)}
+function updateImages(a){document.querySelectorAll(`[data-cover="${a.day}-${a.type}"],[data-detailcover="${a.day}-${a.type}"]`).forEach(el=>{if(a.cover&&el.src!==a.cover)el.src=a.cover});document.querySelectorAll(`[data-portrait="${a.day}-${a.type}"]`).forEach(el=>{if(a.portrait)el.src=a.portrait})}
+function loadArt(a){const q=encodeURIComponent(a.artist+' '+a.title);jsonp('https://api.deezer.com/search/album?q='+q+'&limit=12',result=>{const items=result?.data||[];items.sort((x,y)=>matchScore(y,a)-matchScore(x,a));const best=items[0];if(best&&matchScore(best,a)>=9){a.cover=best.cover_xl||best.cover_big||best.cover_medium||'';a.portrait=best.artist?.picture_big||best.artist?.picture_medium||'';updateImages(a)}})}
+// Load in small batches to avoid overloading remote image/catalogue services.
+let index=0;function enrichBatch(){const batch=albums.slice(index,index+6);batch.forEach(loadArt);index+=6;if(index<albums.length)setTimeout(enrichBatch,1250)}setTimeout(enrichBatch,250);
+</script></body></html>
